@@ -1,7 +1,9 @@
 # Multi-carrier transmissions
 ## Description
-It contains Matlab/Octave code for the simulation of multi-carrier wireless systems. The following characteristics have been implemented:
+It contains the Matlab/Octave code for the simulation of multi-carrier wireless systems. The following characteristics have been implemented:
 * Transmission scheme: OFDM
-* System type: SISO
-* Carrier modulation type: BPSK
+* System type: Single-input single-output (SISO)
+* Subcarrier modulation type: BPSK
+* Fading type: Frequency selective 
+* Fading model: Rayleigh 
  
